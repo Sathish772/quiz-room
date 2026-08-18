@@ -1,0 +1,188 @@
+# Quiz Room export
+# Name: Sample_test_9
+# Questions: 26
+# Seconds per question: 30
+# Exported: 2026-08-18T16:32:03.879Z
+# ---
+
+Q: Which protocol assigns IP address to the client connected to the Internet?
+A) DHCP*
+B) IP
+C) RPC
+D) UDP
+Category: Networking Protocols
+
+Q: When two different message digests have the same value, it is called as
+A) Attack
+B) Collision*
+C) Hash
+D) Crypto Analysis
+Category: Cryptography
+
+Q: The number of keys required in a group of N people to communicate with each other using symmetric key cryptography system is
+A) N
+B) N(N+1)
+C) N(N-1)/2*
+D) (N-1)^2
+Category: Cryptography
+
+Q: Cryptanalysis of RSA focuses on
+A) Discrete logarithmic problem
+B) Integer factorization problem*
+C) Elliptic curve logarithmic problem
+D) Frequency analysis
+Category: Cryptography
+
+Q: Sender A digitally signs a message and sends it to receiver B. B verifies the signature using
+A) A's Public Key*
+B) B's Public Key
+C) B's Private Key
+D) A's Private Key
+Category: Cryptography
+
+Q: Denial of Service attacks are caused by
+A) Authentication
+B) Alteration
+C) Fabrication*
+D) Replay attacks
+Category: Cyber Security
+
+Q: Which protocol provides security at the Transport Layer?
+A) SSL
+B) TLS
+C) Either (1) or (2)
+D) Both (1) and (2)*
+Category: Cyber Security
+
+Q: ____ programs can be used to accomplish functions indirectly that an unauthorized user could not accomplish directly.
+A) Zombie
+B) Worm
+C) Trojan Horses*
+D) Logic Bomb
+Category: Cyber Security
+
+Q: Which of the following adapts to changing conditions?
+A) Stateless Static Filter
+B) Static Packet Filter
+C) Adaptive Packet Filter
+D) Stateful Packet Filter*
+Category: Cyber Security
+
+Q: Which virus rewrites itself completely at each iteration, increasing the difficulty of detection?
+A) Metamorphic Virus*
+B) Polymorphic Virus
+C) Stealth Virus
+D) Encrypted Virus
+Category: Cyber Security
+
+Q: Which of the following attack can endanger the security of Diffie-Hellman method if two parties are not authenticated to each other?
+A) Man-in-the-Middle Attack*
+B) Cipher Text Attack
+C) Plain Text Attack
+D) Denial of Service Attack
+Category: Cryptography
+
+Q: ____ uses the idea of certificate trust levels without Certifying Authority.
+A) X.509
+B) PGP*
+C) KDC
+D) SNMP
+Category: Cryptography
+
+Q: The program threat that explodes on a particular day of the week or date is
+A) Logic Bomb*
+B) Trapdoor
+C) Trojan Horse
+D) Mobile Code
+Category: Cyber Security
+
+Q: Traffic analysis is
+A) Active attack
+B) Passive attack*
+C) Either active or passive attack
+D) Neither active nor passive attack
+Category: Cyber Security
+
+Q: In an RSA system with primes 11, 7 and exponent e = 13, what is the cipher text for the plain text message m = 5?
+A) 24*
+B) 26
+C) 32
+D) 46
+Category: Cryptography
+
+Q: Which of the following attack involves trying every possible key until a proper translation of cipher text into plain text is obtained?
+A) Man-in-the-Middle Attack
+B) Chosen Plain Text Attack
+C) Brute Force Attack*
+D) Chosen Cipher Text Attack
+Category: Cyber Security
+
+Q: Which of the following bypasses all security mechanisms and access a computer program or computer system?
+A) Backdoor*
+B) Masquerading
+C) Phishing
+D) Trojan Horse
+Category: Cyber Security
+
+Q: What technology is used to hide information inside a picture?
+A) Rootkits
+B) Bitmapping
+C) Steganography*
+D) Image Rendering
+Category: Cyber Security
+
+Q: Which web threat is used to fake one's identity?
+A) Sniffing
+B) Spoofing*
+C) Pharming
+D) Phishing
+Category: Cyber Security
+
+Q: A ____ is a program that secretly takes over another Internet-attached computer and then uses that computer to launch attacks.
+A) Worm
+B) Zombie*
+C) Virus
+D) Trap Doors
+Category: Cyber Security
+
+Q: Which of the following statements are true? (a) Confusion hides the relation between cipher text and key. (b) Diffusion hides the relation between cipher text and plain text.
+A) (a) is true
+B) (b) is true
+C) (a) and (b) are true*
+D) Neither (a) nor (b) are true
+Category: Cryptography
+
+Q: Which function is used by a honeypot to prevent spam?
+A) Acts as a desirable mail server in order to lure spammers.*
+B) Delivers suspected spam messages more slowly.
+C) Traps suspected spam messages.
+D) Routes suspected spam to special enclaves in the system.
+Category: Cyber Security
+
+Q: Which of the following are active attacks? (a) Masquerade (b) Replay attack (c) Denial of Service
+A) (a) and (b) only
+B) (b) and (c) only
+C) (a) and (c) only
+D) (a), (b) and (c)*
+Category: Cyber Security
+
+Q: What kind of network should you create when a network administrator needs to link together the various branch offices around the globe for his organization?
+A) LAN
+B) WAN*
+C) MAN
+D) CAN
+Category: Networking
+
+Q: Phishing means
+A) Fraudulently acquiring sensitive information.*
+B) An encryption technique.
+C) An anti-spam technique.
+D) A password building technique.
+Category: Cyber Security
+
+Q: A firewall that uses two TCP connections is a
+A) Bastion
+B) Application Gateway
+C) Circuit Level Gateway*
+D) Packet Filtering
+Category: Cyber Security

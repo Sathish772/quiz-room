@@ -1,0 +1,146 @@
+# Quiz Room export
+# Name: Sample_test_1
+# Questions: 20
+# Seconds per question: 30
+# Exported: 2026-08-18T16:14:50.847Z
+# ---
+
+Q: I/O device communicates with the machine via a connection point called as ____
+A) Bus
+B) Chain
+C) Port*
+D) Driver
+Category: Computer Basics
+
+Q: Cache memory is ____
+A) Bigger and slower than main memory
+B) Bigger and faster than main memory
+C) Smaller and slower than main memory
+D) Smaller and faster than main memory*
+Category: Computer Memory
+
+Q: The performance of the cache memory is frequently measured in terms of a quantity called ____
+A) Speed up
+B) Throughput
+C) Hit rate/ratio*
+D) Execution time
+Category: Computer Memory
+
+Q: Cache memory works on the principle of ____
+A) Locality of data
+B) Locality of information
+C) Locality of memory
+D) Locality of reference*
+Category: Computer Memory
+
+Q: Which of the following RAID level does not include redundancy to improve performance?
+A) RAID Level 0*
+B) RAID Level 1
+C) RAID Level 2
+D) RAID Level 4
+Category: Data Storage
+
+Q: Which of the following RAID level does not employ independent access strategy?
+A) RAID Level 3*
+B) RAID Level 4
+C) RAID Level 5
+D) RAID Level 6
+Category: Data Storage
+
+Q: Devices that provide back-up storage are called ____
+A) Auxiliary memory*
+B) Main memory
+C) Virtual memory
+D) Control memory
+Category: Computer Memory
+
+Q: The magnetic disk is divided into tracks which are further subdivided into ____
+A) Clusters
+B) Sectors*
+C) Vectors
+D) Segments
+Category: Data Storage
+
+Q: Which of the following is not a primary memory?
+A) RAM
+B) ROM
+C) Cache Memory
+D) Flash Memory*
+Category: Computer Memory
+
+Q: Which type of memory allows data access by its content rather than by an address?
+A) Auxiliary Memory
+B) Associative Memory*
+C) Cache Memory
+D) Virtual Memory
+Category: Computer Memory
+
+Q: Match the following RAID levels with their functionality.
+A) A-II, B-I, C-IV, D-III
+B) A-III, B-I, C-IV, D-II
+C) A-II, B-IV, C-I, D-III*
+D) A-IV, B-I, C-III, D-II
+Category: Data Storage
+
+Q: Match the following registers with their corresponding functions.
+A) A-III, B-IV, C-II, D-I*
+B) A-II, B-III, C-IV, D-I
+C) A-II, B-IV, C-I, D-III
+D) A-III, B-I, C-IV, D-II
+Category: Computer Architecture
+
+Q: The rate at which data flow between the drive and the computer is called ____
+A) Rotation Rate
+B) Transfer Rate*
+C) Access Rate
+D) Seek Rate
+Category: Data Storage
+
+Q: Which of the following statement(s) is/are true about Solid State Disk (SSD)?
+A) (a) only
+B) (a) and (c)
+C) (b) and (c)
+D) (a), (b) and (c)*
+Category: Data Storage
+
+Q: In a multiprocessor environment, the ability of the system to execute memory operations correctly where multiple copies must be kept identical in all caches is called ____
+A) Cache Coherence*
+B) Cache Replication
+C) Cache Write-up
+D) Cache Write-back
+Category: Computer Memory
+
+Q: The memory that is part of a control unit is referred to as ____
+A) Main Memory
+B) Auxiliary Memory
+C) Control Memory*
+D) Cache Memory
+Category: Computer Memory
+
+Q: Which of the following is not a characteristic of a virus?
+A) Replicates itself and infects systems
+B) Processes and stores input data*
+C) Propagates from one computer to another
+D) Crashes and destroys data
+Category: Cyber Security
+
+Q: A form of virus that mutates with every infection making detection by signature impossible is ____
+A) Boot Sector Virus
+B) Parasitic Virus
+C) Polymorphic Virus*
+D) Stealth Virus
+Category: Cyber Security
+
+Q: The process used to start up a computer every time it is powered on is called ____
+A) POST Process
+B) BIOS Process
+C) Boot Process*
+D) CMOS Process
+Category: Operating Systems
+
+Q: Which of the following task is not part of motherboard configuration during PC assembling?
+A) Setting the Voltage
+B) Setting Cache Size and Type*
+C) Installing CPU and CPU Fan
+D) Configuring Memory Speed
+Category: Hardware Assembly

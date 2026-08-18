@@ -1,0 +1,146 @@
+# Quiz Room export
+# Name: Sample_test_3
+# Questions: 20
+# Seconds per question: 30
+# Exported: 2026-08-18T16:16:52.053Z
+# ---
+
+Q: Which of the following ports is not suitable for connecting digital cameras to a computer?
+A) SCSI Port*
+B) Serial/Parallel Port
+C) USB Port
+D) IEEE 1394 Port
+Category: Computer Ports
+
+Q: A joystick is primarily used for ____.
+A) Computer Gaming*
+B) Drawing Pictures
+C) Editing Text
+D) Controlling Sound
+Category: Input Devices
+
+Q: USB stands for ____.
+A) Universal Serial Bus*
+B) Universal Synchronous Bus
+C) Unified Serial Bus
+D) Unified Synchronous Bus
+Category: Computer Terminology
+
+Q: Which of the following device is an output device?
+A) Keyboard
+B) Mouse
+C) Printer*
+D) Scanner
+Category: Hardware Devices
+
+Q: Which of the following interface is best suited for digital video cameras?
+A) RS-232
+B) IEEE 484
+C) IEEE 1394*
+D) RS-325
+Category: Computer Interfaces
+
+Q: A CRT's refresh rate is expressed in
+A) Decibel
+B) Hertz*
+C) Neper
+D) Bel
+Category: Display Technology
+
+Q: Choose the correct option for the following statements. (a) Active matrix LCD use thin film transistor technology. (b) Passive matrix LCD use electrodes instead of pixels. (c) Active matrix LCD displays produces a sharp, clear image with good contrast. (d) Passive matrix LCD displays produces a sharp, clear image with good contrast.
+A) (c), (d) are true and (a), (b) are false
+B) (a), (b) are true and (c), (d) are false
+C) (a), (c) are true and (b), (d) are false*
+D) (b), (d) are true and (a), (c) are false
+Category: Display Technology
+
+Q: Match the passive matrix liquid crystal display type according to its functionality.
+A) A-I, B-II, C-III
+B) A-II, B-III, C-IV*
+C) A-I, B-IV, C-III
+D) A-II, B-I, C-IV
+Category: Display Technology
+
+Q: Which of the following delivery method of scanner use light source and CCD array? (a) Flat bed scanners (b) Sheet-fed scanners (c) Drum scanner
+A) (a), (b) and (c)
+B) (a) and (b) only*
+C) (a) and (c) only
+D) (b) and (c) only
+Category: Input Devices
+
+Q: Match the following cable type with its corresponding maximum segment length.
+A) A-V, B-IV, C-II, D-III
+B) A-V, B-II, C-IV, D-III
+C) A-IV, B-II, C-III, D-I
+D) A-IV, B-I, C-V, D-II*
+Category: Networking Cables
+
+Q: NTFS stands for
+A) Network Terminal File System
+B) New Technology File System*
+C) Native Terminal File System
+D) Native Technology File System
+Category: Operating Systems
+
+Q: Which method prevents installation of device drivers not authorized by Microsoft in Windows operating system?
+A) Malware
+B) Disabling drivers
+C) Driver signing*
+D) Device handling
+Category: Operating Systems
+
+Q: Which of the following operating system is first 3D-operating system?
+A) Windows Vista*
+B) Windows XP
+C) Windows 7
+D) Windows 8
+Category: Operating Systems
+
+Q: How do you set user account password in Windows 10?
+A) Start button → Settings → Accounts → Sign-in options*
+B) Start button → Settings → Accounts → Set password
+C) Start button → Settings → User accounts → Change password
+D) Start button → Settings → User accounts → Create password
+Category: Operating Systems
+
+Q: Which is the new brand built-in web browser for Windows 10 Operating System?
+A) Opera
+B) Internet Explorer Pro
+C) Microsoft Edge*
+D) UC Browser
+Category: Web Browsers
+
+Q: ____ contain code that can be called upon by other processes so that programmers need not re-create the code for each application.
+A) DLL*
+B) XML
+C) COM
+D) CONFIG
+Category: Operating Systems
+
+Q: ____ is a special boot mode that allows Windows 7 to test and report on the functionality of internal RAM.
+A) Local Security Policy
+B) Performance Monitor
+C) Task Scheduler
+D) Windows Memory Diagnostic*
+Category: Operating Systems
+
+Q: The following Windows 10 security feature lets the user use accessories to sign in using facial recognition or fingerprint.
+A) Simple PIN
+B) Windows Hello*
+C) Picture Password
+D) Windows Photoframe
+Category: Operating Systems
+
+Q: Windows XP mode is supported in which Windows 7 editions(s)?
+A) Starter, Home Premium and Enterprise
+B) Professional, Ultimate and Enterprise*
+C) Enterprise and Ultimate only
+D) Professional only
+Category: Operating Systems
+
+Q: In what directory/folder is the 32-bit version of the command prompt located on 64-bit systems of Windows 7?
+A) C:\Windows\DOS32
+B) C:\Windows\System32
+C) C:\Program Files
+D) C:\Windows\SysWOW64*
+Category: Operating Systems

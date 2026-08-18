@@ -1,0 +1,146 @@
+# Quiz Room export
+# Name: Sample_test_2
+# Questions: 20
+# Seconds per question: 30
+# Exported: 2026-08-18T16:15:50.817Z
+# ---
+
+Q: One Petabyte is equal to ____ bytes.
+A) 10^6
+B) 10^12
+C) 10^15*
+D) 10^18
+Category: Data Units
+
+Q: Which is the software that controls a particular type of device attached to your computer?
+A) Operating System
+B) Device Driver*
+C) Compiler
+D) Application Software
+Category: System Software
+
+Q: Which of the following is the most powerful of the computer family?
+A) Mini Computer
+B) Mainframe Computer
+C) Micro Computer
+D) Super Computer*
+Category: Computer Types
+
+Q: "A password grabbing login program" is caused by which malware?
+A) Back-door
+B) Trojan Horse*
+C) Spyware
+D) Key Logger
+Category: Cyber Security
+
+Q: The software that tracks your Internet browsing habits and redirects your browser to a commercial site is called ____
+A) Adware*
+B) Spyware
+C) Keyware
+D) Rootware
+Category: Cyber Security
+
+Q: If you turn on a PC and the boot-up process halts, giving a message "Non-System Disk or Disk Error", then it is due to ____
+A) An attempt to boot from a non-bootable disk*
+B) Having a failed hard drive
+C) Corrupted ROM chip
+D) Keyboard stuck/error
+Category: Troubleshooting
+
+Q: Which software is designed to exploit a computer user and is a broad term covering computer viruses, worms, Trojan horse, adware, etc.?
+A) Back doors
+B) Key Logger
+C) Bots
+D) Malware*
+Category: Cyber Security
+
+Q: Which of the following is the amount of time the power supply will continue to provide operating levels of power after its input power source is lost?
+A) Efficiency
+B) Hold-up Time*
+C) Ripple Time
+D) PG Delay
+Category: Hardware Components
+
+Q: Match the following functions with their corresponding power supply functionality.
+A) A-I, B-IV, C-II, D-III
+B) A-IV, B-I, C-III, D-II*
+C) A-IV, B-III, C-I, D-II
+D) A-I, B-II, C-IV, D-III
+Category: Hardware Components
+
+Q: Which is the first electronic computer in the world?
+A) UNIVAC
+B) EDVAC
+C) ENIAC*
+D) Von Neumann
+Category: Computer History
+
+Q: Which of the following is a portable pen-based computer?
+A) Google Assistant
+B) Personal Digital Assistant (PDA)*
+C) Laptop
+D) PARAM
+Category: Computer Types
+
+Q: Which is the first high-level programming language?
+A) BASIC
+B) COBOL
+C) FORTRAN*
+D) PASCAL
+Category: Programming Languages
+
+Q: Which of the following can cause a computer to hang or crash?
+A) Glitch
+B) Bug*
+C) Squawk
+D) Exception
+Category: Software Errors
+
+Q: Choose the correct statements about CMOS.
+A) (a), (b) & (d) only
+B) (a) & (b) only
+C) (a) & (c) only
+D) (a), (b) & (c) only*
+Category: Hardware Components
+
+Q: DVI cable is used to connect the monitor to the VGA port. Which type of DVI blends both analog and digital signals?
+A) DVI-A/D
+B) DVI-I*
+C) DVI-H
+D) DVI-VGA
+Category: Display Interfaces
+
+Q: The Central Processing Unit (CPU) consists of ____.
+A) (a), (c), (d)
+B) (b), (c), (d)
+C) (a), (b), (c)*
+D) (a), (b), (d)
+Category: Computer Architecture
+
+Q: Which of the following is not an ingredient of toner?
+A) Silver*
+B) Silica
+C) Iron
+D) Wax
+Category: Printer Hardware
+
+Q: The amount of time taken by the beginning of the disk drive sector to reach the head position is called ____.
+A) Seek Time
+B) Rotational Latency*
+C) Transfer Time
+D) Rotational Sensing
+Category: Data Storage
+
+Q: Which device converts the digital data signal of a PC into a form that can be transmitted over a telephone line?
+A) Teleport
+B) Modem*
+C) Adapter
+D) Router
+Category: Networking
+
+Q: The port used by the Ethernet network is ____.
+A) VGA Port
+B) RJ-45 Port*
+C) PS/2 Port
+D) CGA Port
+Category: Networking Hardware

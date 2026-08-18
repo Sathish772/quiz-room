@@ -1,0 +1,146 @@
+# Quiz Room export
+# Name: Sample_test-6
+# Questions: 20
+# Seconds per question: 30
+# Exported: 2026-08-18T16:24:09.849Z
+# ---
+
+Q: #N/A error refers to ____ in Excel.
+A) Not applicable*
+B) Null value available
+C) No value is available
+D) Nothing applicable
+Category: Spreadsheet
+
+Q: Which of the following is printed by default when a MS Excel file is printed?
+A) Entire workbook
+B) First sheet
+C) Selection
+D) Active sheet*
+Category: Spreadsheet
+
+Q: Choose invalid statement about conditional formatting in MS Excel.
+A) Can highlight interesting cells based on content.
+B) Can visualize data using data bars.
+C) Can visualize data using icon sets based on criteria.
+D) Can highlight cell content using Bold, Italic and Underline.*
+Category: Spreadsheet
+
+Q: Which among the following is not an option for Clear feature of editing in MS Excel?
+A) Clear format
+B) Clear bookmark*
+C) Clear comments
+D) Clear content
+Category: Spreadsheet
+
+Q: What is the functionality of Protect Sheet in MS Excel?
+A) It protects worksheet and contents of locked cells.*
+B) It protects worksheet against summarization.
+C) It protects worksheet against report generation.
+D) It protects by blocking new sheet creation.
+Category: Spreadsheet
+
+Q: What is the minimum value allowed for date in MS Excel for Windows?
+A) 1 Jan, 1900*
+B) 1 Jan, 1890
+C) 1 Jan, 1990
+D) 1 Jan, 2000
+Category: Spreadsheet
+
+Q: In MS Excel, which charts are used to display trends over time?
+A) Column chart
+B) Line chart*
+C) Area chart
+D) Scatter chart
+Category: Spreadsheet
+
+Q: Which MS Excel function is used to convert a number to text?
+A) Bahttext*
+B) Dollar
+C) Code
+D) Char
+Category: Spreadsheet
+
+Q: Which feature of MS Excel comes with demographic statistics?
+A) Data Map*
+B) Shared List
+C) Demo Map
+D) Demodata validation
+Category: Spreadsheet
+
+Q: ____ function removes non-printing characters stored in cell in MS Excel.
+A) Remove
+B) STRIP
+C) CLEAN*
+D) Both (2) and (3)
+Category: Spreadsheet
+
+Q: How many sheets are there by default when a file is created in MS Excel?
+A) One
+B) Three*
+C) Five
+D) Nine
+Category: Spreadsheet
+
+Q: Which MS Excel mathematical function returns the sum total of the sums of squares of numbers in two corresponding ranges or arrays?
+A) SUMSQ
+B) SUMX2MY2
+C) SUMX2PY2*
+D) SUMXMY2
+Category: Spreadsheet
+
+Q: Which of the following feature contains alternative text provision for a picture in MS Excel picture tools?
+A) Adjust
+B) Picture Styles
+C) Arrange
+D) Size and Properties*
+Category: Spreadsheet
+
+Q: Which MS Excel template is used to keep track of employee's work weekly?
+A) Employee Card
+B) Time Sheet*
+C) Time Card
+D) Project Management
+Category: Spreadsheet
+
+Q: It provides options for Bullets and Numbering in MS PowerPoint. Choose the valid values from List-I and List-II.
+A) A-IV, B-I, C-II, D-III*
+B) A-II, B-III, C-I, D-IV
+C) A-IV, B-III, C-II, D-I
+D) A-II, B-III, C-IV, D-I
+Category: Presentation Software
+
+Q: Slides in PowerPoint can be hidden by ____.
+A) Hide Slide in Tools*
+B) Remove Slide in View
+C) Hide Slide in Edit
+D) Hide Slide in Outline
+Category: Presentation Software
+
+Q: What are the correct set of choices for slide transitions in MS PowerPoint?
+A) Fades & Dissolves, Wipes, Push & Cover, Slides & Bars, Random*
+B) Squares, Circles, Cross, Random, Bars
+C) Shutter, Wiper, Pull & Cover, Pie & Bars, Random
+D) Flutter, Dissolve, Wipes, Scatter, Gather
+Category: Presentation Software
+
+Q: What are the valid values for transition speed for MS PowerPoint slides?
+A) 10,20,30 ms
+B) Slow,Medium,Fast*
+C) On mouse click, On key press
+D) Quick, Slow, On click
+Category: Presentation Software
+
+Q: Which among the following allows to insert action to the selected object to specify what should happen when you click on the object?
+A) MS Word
+B) MS Excel
+C) MS PowerPoint*
+D) MS Access
+Category: Presentation Software
+
+Q: Which file format is not allowed for sound files by MS PowerPoint 2007?
+A) MPEG
+B) AIFF
+C) WAV
+D) WAX*
+Category: Presentation Software

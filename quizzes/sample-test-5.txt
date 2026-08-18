@@ -1,0 +1,146 @@
+# Quiz Room export
+# Name: Sample_test_5
+# Questions: 20
+# Seconds per question: 30
+# Exported: 2026-08-18T16:21:07.474Z
+# ---
+
+Q: Choose the correct option. (a) Candidate key must have a unique value. (b) A table can have multiple candidate keys. (c) Candidate key can be null.
+A) Only (a) is correct
+B) Only (a) and (b) are correct*
+C) Only (b) and (c) are correct
+D) (a), (b) and (c) are correct
+Category: Databases
+
+Q: Short duration locks are known as ____ in database management system.
+A) Slock
+B) Small lock
+C) Latch*
+D) Convoy
+Category: Databases
+
+Q: Choose the correct set of Data Definition Language (DDL) commands of SQL.
+A) CREATE, BUILD, RUN
+B) CREATE, ALTER, DELETE
+C) CREATE, DROP, ALTER*
+D) CREATE, SELECT, DELETE
+Category: Databases
+
+Q: Which among the following keys represent referential integrity?
+A) Super key
+B) Primary key
+C) Candidate key
+D) Foreign key*
+Category: Databases
+
+Q: Which data structure is used in relational data model to store data?
+A) Tree
+B) Graph
+C) Array
+D) Structure*
+Category: Databases
+
+Q: Internal commands in DOS are
+A) CLS, RD, LABEL
+B) DIR, REN, SYS
+C) TIME, TYPE, DIR*
+D) DEL, DISK, COPY
+Category: Operating Systems
+
+Q: ____ command is used to recover the deleted files in DOS.
+A) RESTORE
+B) BACKUP
+C) REDO
+D) UNDELETE*
+Category: Operating Systems
+
+Q: DOS command for displaying all files having extension .doc page by page from C:\exam.
+A) PRINT C:\exam*.doc /P
+B) LS C:\exam*.doc /P
+C) DIR C:\exam*.doc /P*
+D) FILE C:\exam*.doc /P
+Category: Operating Systems
+
+Q: In DOS command "RESTORE", state value 1 means
+A) Successful restoration*
+B) No file found to restore
+C) Restore operation ended
+D) Restoration aborted
+Category: Operating Systems
+
+Q: Maximum length of DOS command using any optional parameter is
+A) 26 characters
+B) 87 characters
+C) 127 characters*
+D) 63 characters
+Category: Operating Systems
+
+Q: Which Operating System doesn't support long file names?
+A) OS/2
+B) Windows 95
+C) MS-DOS*
+D) Windows NT
+Category: Operating Systems
+
+Q: DOS system file consists of
+A) IBMBIO.COM, IBMDOS.COM, COMMAND.COM*
+B) COMMAND.COM, IBMBIO.COM, FORMAT.COM
+C) SYS.COM, IBMBIO.COM, IBMDOS.COM
+D) IBMDOS.COM
+Category: Operating Systems
+
+Q: What will be the effect of the MS-DOS command DIR /W?
+A) It will set the width of current window.
+B) It will display the directories.
+C) It will display the files and folders in wide window format.*
+D) It will display the folders only.
+Category: Operating Systems
+
+Q: ____ is useful to display or remove system environment variable in DOS.
+A) AUTO SET
+B) DISP
+C) PATH
+D) SET*
+Category: Operating Systems
+
+Q: In a multiprogramming environment
+A) The processor executes more than one process at a time.
+B) The programs are developed by more than one person.
+C) More than one program resides in the memory.*
+D) A single user can execute many programs at the same time.
+Category: Operating Systems
+
+Q: The command that is used to generate a report on power issues in Windows 7 operating system is
+A) POWERCFG.EXE*
+B) SC.EXE
+C) POWERMGM.EXE
+D) NET.EXE
+Category: Operating Systems
+
+Q: ____ accessories of Windows operating system is a terminal emulation program to connect with another computer.
+A) TCP Terminal
+B) Fax Terminal
+C) HyperTerminal*
+D) Network Terminal
+Category: Operating Systems
+
+Q: MIDI refers to ____.
+A) Musical Input Digital Interface
+B) Musical Instrument Digital Interface*
+C) Musical Interface Device Input
+D) Musical Interface and Digital Interface
+Category: Multimedia
+
+Q: Alt + Spacebar in Windows is used to open ____.
+A) Control Menu*
+B) Settings
+C) File Manager
+D) Taskbar
+Category: Operating Systems
+
+Q: Air brush in Paint is useful for ____.
+A) Spray paint with broad patterns*
+B) To draw hollow diagrams
+C) To draw line by line
+D) Spray lines with small pixels
+Category: Graphics Software

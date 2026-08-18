@@ -1,0 +1,146 @@
+# Quiz Room export
+# Name: Sample_test_7
+# Questions: 20
+# Seconds per question: 30
+# Exported: 2026-08-18T16:25:09.191Z
+# ---
+
+Q: Choose the correct set of options for Add Effect feature of Custom Animation in PowerPoint.
+A) Entrance, Emphasis, Exit, Motion Paths*
+B) Entrance, Animate, Transition, Sound
+C) Entry, Exit, Advance Slide, Transition
+D) Entry, Slideshow, Notes, Motion Paths
+Category: Presentation Software
+
+Q: Which of the following is unique to PowerPoint and cannot be inserted in MS Word/MS Excel?
+A) Picture
+B) Clip Art
+C) Photo Album*
+D) Smart Chart
+Category: Presentation Software
+
+Q: Hyperlinks are inserted in PowerPoint in ____ menu.
+A) Action Settings
+B) Insert*
+C) View
+D) Task
+Category: Presentation Software
+
+Q: To change the sliding time in Slide Show of PowerPoint ____ is useful.
+A) Modify New Timings
+B) Rehearse New Timings*
+C) Set Sliding Time
+D) Both (1) and (2)
+Category: Presentation Software
+
+Q: ____ displays table data in a customized format in MS Access.
+A) Table
+B) Records
+C) Window
+D) Forms*
+Category: Databases
+
+Q: In MS Access, Indexing is useful for ____.
+A) Searching easily*
+B) Inserting easily
+C) Deleting easily
+D) Modifying easily
+Category: Databases
+
+Q: To insert current time in the field of a record in MS Access, ____ is used.
+A) Ctrl + '
+B) Ctrl + –
+C) Ctrl + ;
+D) Shift + Ctrl + ;*
+Category: Databases
+
+Q: What is a dynaset?
+A) All information contained in Access datasheet
+B) A dynamic set of data meeting your query criteria*
+C) A dynamic set of key fields for indexing
+D) All fields contained in an MS Access table
+Category: Databases
+
+Q: Which of the following property of MS Access lets you specify error checks for text field?
+A) Integrity Constraint
+B) Validation Rule*
+C) Validation Text
+D) Check Error
+Category: Databases
+
+Q: MS Access cannot import data from ____ external source file.
+A) Excel
+B) PDF*
+C) Paradox
+D) dBASE
+Category: Databases
+
+Q: Which of the following wizard is useful to choose a value from another table or from the result of SQL statement in MS Access?
+A) Window Wizard
+B) Lookup Wizard*
+C) Cross Wizard
+D) Import Wizard
+Category: Databases
+
+Q: Choose the correct statements about Primary Key in MS Access. (a) Only one primary key for a table. (b) Primary key can use multiple fields. (c) Access automatically creates the primary key.
+A) (a) and (b) only
+B) (b) and (c) only
+C) (a) and (c) only
+D) (a), (b) and (c)*
+Category: Databases
+
+Q: Which feature of MS Access allows to enforce integrity constraints?
+A) Edit Relationship*
+B) Edit Macro
+C) Edit Validation
+D) Database Documenter
+Category: Databases
+
+Q: Which of the following defines how the data in tables is related, such as ID fields or name fields in different tables should match?
+A) Attribute Dependencies
+B) Object Dependencies
+C) Relationships*
+D) Field Dependencies
+Category: Databases
+
+Q: What page orientations are provided by MS Word? (a) Portrait (b) Landscape (c) Legal (d) Executive
+A) (a) and (b) only*
+B) (c) and (d) only
+C) (a), (b) and (c) only
+D) (a), (b), (c) and (d)
+Category: Word Processor
+
+Q: ____ are decorative first letters or words that have been stylized and are usually bigger than surrounding text.
+A) WordArt
+B) Chart Art
+C) Drop Cap*
+D) Text Cap
+Category: Word Processor
+
+Q: Match List-I to List-II pertaining to MS Word.
+A) A-I, B-II, C-III
+B) A-III, B-II, C-I
+C) A-III, B-I, C-II*
+D) A-I, B-III, C-II
+Category: Word Processor
+
+Q: What is used to assign a name to a specific point in a MS Word document?
+A) WordArt
+B) ClipArt
+C) Bookmark*
+D) Hyperlink
+Category: Word Processor
+
+Q: Which of the following can be applied to a document in MS Word Print dialog box properties?
+A) Macro
+B) Watermark*
+C) Bookmark
+D) WordArt
+Category: Word Processor
+
+Q: In MS Word macro usage has various activities, select the correct sequence of mandatory steps. (a) Group together a series of Word commands into a single command by recording a macro. (b) Record isolated actions here and there as the fancy strikes. (c) Edit macro with the help of Visual Studio environment. (d) Choose a macro and run it on selected text. (e) A macro can be deleted using Organizer dialog box.
+A) (a), (d)*
+B) (a), (b), (d), (c)
+C) (a), (b), (c), (d), (e)
+D) (a), (c), (d)
+Category: Word Processor

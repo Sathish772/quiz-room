@@ -1,0 +1,104 @@
+# Quiz Room export
+# Name: Sample_test_10
+# Questions: 14
+# Seconds per question: 30
+# Exported: 2026-08-18T16:32:35.743Z
+# ---
+
+Q: Which of the following statements are true about asymmetric key cryptography encryption? (a) Encryption can be done using Sender's Private Key. (b) Encryption can be done using Sender's Public Key. (c) Encryption can be done using Receiver's Private Key. (d) Encryption can be done using Receiver's Public Key.
+A) (a) only
+B) (c) only
+C) Both (a) and (b)
+D) Both (a) and (d)*
+Category: Cryptography
+
+Q: Which of the following is true about macro viruses?
+A) They depend on the operating system to propagate.
+B) They are larger than traditional viruses.
+C) They depend on applications to propagate.*
+D) They are written in low-level languages to avoid detection.
+Category: Cyber Security
+
+Q: Trojan horses fit into which of the following models? (a) Continuing to perform the function of the original program and additionally performing a separate malicious activity. (b) Continuing to perform the function of the original program but modifying the function to perform malicious activity or to disguise other malicious activity. (c) Performing a malicious function that completely replaces the function of the original program.
+A) (a) only
+B) (a) and (b) only
+C) (b) and (c) only
+D) (a), (b) and (c)*
+Category: Cyber Security
+
+Q: Which of the following type of attack can modify data?
+A) Passive Attack
+B) Active Attack*
+C) Both Active and Passive Attacks
+D) Neither Active nor Passive Attacks
+Category: Cyber Security
+
+Q: For symmetric key cryptography to work between A and B, both should use
+A) Different keys
+B) The same key*
+C) Different encryption, decryption algorithms
+D) Different keys and different encryption, decryption algorithms
+Category: Cryptography
+
+Q: Which of the following acts as a barrier between a trusted network and an untrusted network?
+A) Bridge
+B) Router
+C) Firewall*
+D) Both (1) and (2)
+Category: Cyber Security
+
+Q: Which of the following is a popular mechanism that requires an authentication server and ticket granting server?
+A) KDC
+B) Kerberos*
+C) CA
+D) Firewall
+Category: Cyber Security
+
+Q: The use of NAT in conjunction with private addressing is beneficial because (a) Internal servers cannot be accessed by external clients over the Internet. (b) It saves public IP address. (c) It makes the transition to IPv6 unnecessary.
+A) (a) and (c)
+B) (b) and (c)
+C) (a) and (b)*
+D) (a), (b) and (c)
+Category: Networking
+
+Q: Match the following network given in List-I to its area covered in List-II.
+A) A-I, B-II, C-III
+B) A-III, B-II, C-I
+C) A-III, B-I, C-II
+D) A-II, B-III, C-I*
+Category: Networking
+
+Q: Which of the following is true for WANs? (a) The subnet of WAN consists of transmission lines and switching elements. (b) A good example of a switched WAN is ATM network. (c) A point-to-point WAN is often used to provide internet access.
+A) (a) and (b)
+B) (b) and (c)
+C) (a) and (c)
+D) (a), (b) and (c)*
+Category: Networking
+
+Q: Which of the following is/are performed by a web proxy? (a) Web page caching (b) Authentication (c) Spam filtering
+A) (a) and (c)
+B) (a) and (b)*
+C) (b) and (c)
+D) (a), (b) and (c)
+Category: Web Technologies
+
+Q: Which of the following is/are the types of firewall? (a) Packet filtering firewall (b) Application gateway (c) Screen host firewall
+A) (a) and (c)
+B) (b) and (c)
+C) (a), (b) and (c)*
+D) (a) and (b)
+Category: Cyber Security
+
+Q: Which TCP port is used for e-mail traffic?
+A) 80
+B) 25*
+C) 53
+D) 23
+Category: Networking Protocols
+
+Q: In Firewall functionality, NAT stands for
+A) Network Address Transmission
+B) Network Address Transformation
+C) Network Access Translation
+D) Network Address Translation*
+Category: Networking Protocols

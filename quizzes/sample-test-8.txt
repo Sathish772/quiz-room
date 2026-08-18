@@ -1,0 +1,146 @@
+# Quiz Room export
+# Name: Sample_test_8
+# Questions: 20
+# Seconds per question: 30
+# Exported: 2026-08-18T16:29:33.271Z
+# ---
+
+Q: In MS Word print dialog box, booklet printing is associated with an option. Choose it. If it is not checked, booklet printing is not possible.
+A) Fit to Page
+B) Watermark
+C) Print on Both Sides*
+D) Page Order
+Category: Word Processor
+
+Q: Which feature of MS Word is used to copy character formatting from place to place?
+A) Format Pointer
+B) Copy-Paste
+C) Format Brush*
+D) Format Style
+Category: Word Processor
+
+Q: Final outcome of MS Word Mail Merge can be one of three options. Choose the incorrect option from the following.
+A) Edit Individual Document / New Document
+B) Print the Documents
+C) Send E-mail Messages
+D) Create PDF for each Mail Merged Page*
+Category: Word Processor
+
+Q: How is the information of recipients organized in a data source for mail merge?
+A) As a Paragraph
+B) In a Table*
+C) In a Tree
+D) As a Chart
+Category: Word Processor
+
+Q: MS Word Mail Merge Wizard has six steps listed below. What is the correct sequence of steps? (a) Select document type (b) Select recipients (c) Select starting document (d) Preview e-mail message (e) Write e-mail message (f) Complete the merge
+A) (a), (b), (c), (d), (e), (f)
+B) (a), (c), (b), (e), (d), (f)*
+C) (a), (c), (b), (e), (f), (d)
+D) (a), (c), (e), (b), (f), (d)
+Category: Word Processor
+
+Q: ____ command for inserting new line without creating new paragraph in Word.
+A) Shift + Enter*
+B) Alt + Enter
+C) Shift + Home
+D) Alt + Home
+Category: Word Processor
+
+Q: ____ is useful for searching synonyms in MS Word.
+A) Dictionary
+B) Library
+C) Thesaurus*
+D) Bookmark
+Category: Word Processor
+
+Q: In MS Word, Callouts are useful for ____.
+A) Labels to Graphics*
+B) Names to Paragraphs
+C) Call to Macros
+D) To Send Mail Merge
+Category: Word Processor
+
+Q: ____ is useful to restore the actions performed on text in document.
+A) Redo
+B) Delete
+C) Restore
+D) Undo*
+Category: Word Processor
+
+Q: In MS Excel, SUM(D1:F1 D5:F8) produces ____ error.
+A) #NUM!
+B) #VALUE!
+C) #REF!
+D) #NULL!*
+Category: Spreadsheet
+
+Q: What is demilitarized zone?
+A) The area between a trusted network and an untrusted network*
+B) The area between ISP to military area
+C) The area surrounded by secured servers
+D) The area surrounded by the military
+Category: Networking Security
+
+Q: Which of the following may be performed by the Linux firewall, Netfilter/IPTables? (a) Traffic rate limiting (b) Filtering on MAC address (c) Authentication (d) Stateful packet inspection
+A) (a), (b) and (c)
+B) (b), (c) and (d)
+C) (a), (c) and (d)
+D) (a), (b) and (d)*
+Category: Networking Security
+
+Q: Match the following firewalls given in List-I with the corresponding layers of OSI model given in List-II.
+A) A-I, B-II, C-III, D-IV
+B) A-III, B-II, C-I, D-IV
+C) A-IV, B-III, C-II, D-I*
+D) A-IV, B-II, C-III, D-I
+Category: Networking Security
+
+Q: Which of the following is used to provide two-factor authentication? (a) Smart cards or tokens (b) PIN or Password (c) Login name and Password
+A) (a) only
+B) (b) only
+C) (a) and (b) only*
+D) (c) only
+Category: Cyber Security
+
+Q: Which of the following characteristics is most widely used in fingerprint recognition?
+A) Number and coordination of arch pattern
+B) Number and coordination of loop pattern
+C) Number and coordination of whorl pattern
+D) Coordinates and orientations of fingerprint minutiae*
+Category: Biometrics
+
+Q: Which of the following is not an element/field of the X.509 authentication?
+A) Issuer Name
+B) Serial Modifier*
+C) Issuer Unique Identifier
+D) Signature
+Category: Cyber Security
+
+Q: A VPN enables ____. (a) Private communication between two or more parties over leased lines. (b) Secure communication between business partner organizations. (c) Secure communication over a LAN. (d) Remote login to internal machines within an organization.
+A) (a), (b) and (c)
+B) (a), (b) and (d)*
+C) (a), (c) and (d)
+D) (b), (c) and (d)
+Category: Networking
+
+Q: ____ is an analog device that works with signals on the cables to which they are connected.
+A) Router
+B) Bridge
+C) Switch
+D) Repeater*
+Category: Networking Hardware
+
+Q: Which among the following protocol does not pertain to Transport Layer?
+A) SCTP
+B) TCP
+C) UDP
+D) IGMP*
+Category: Networking Protocols
+
+Q: Match the following devices given in List-I to their corresponding layers in List-II.
+A) A-II, B-III, C-I
+B) A-II, B-III, C-IV*
+C) A-II, B-IV, C-III
+D) A-IV, B-III, C-II
+Category: Networking Hardware

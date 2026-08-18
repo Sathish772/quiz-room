@@ -1,0 +1,146 @@
+# Quiz Room export
+# Name: Sample_test_4
+# Questions: 20
+# Seconds per question: 30
+# Exported: 2026-08-18T16:17:56.112Z
+# ---
+
+Q: Data about data is normally termed as ____ in database management system.
+A) Directory
+B) Data bank
+C) Meta data*
+D) Index data
+Category: Databases
+
+Q: Which one of the following is not true for a view of a database management system?
+A) View is derived from other tables.
+B) View is a virtual table.
+C) A view definition is permanently stored as part of the database.
+D) View never contains derived columns.*
+Category: Databases
+
+Q: Transaction processing is not associated with
+A) Producing detail, summary or exception reports*
+B) Recording a business activity
+C) Confirming an action or triggering a response
+D) Maintaining data
+Category: Databases
+
+Q: Which one of the following statement is false?
+A) The data dictionary is normally maintained by the database administrator.
+B) Data elements in the database can be modified by changing the data dictionary.*
+C) The data dictionary contains the name and description of each data element.
+D) The data dictionary is a tool used exclusively by the database administrator.
+Category: Databases
+
+Q: The language used in application programs to request data from the DBMS is referred to as the ____.
+A) DML*
+B) DDL
+C) VDL
+D) SDL
+Category: Databases
+
+Q: Which of the following statements is not correct in case of a database?
+A) Primary goal of a database system is to share data with multiple users.
+B) It is possible to change a method or property inherited from a higher level class.*
+C) While companies collect data all the time, the structure of the data changes very often.
+D) In a client/server environment, data independence causes client-side applications to be essentially independent of the database stored on the server side.
+Category: Databases
+
+Q: Which statement of Oracle is used to establish the current transaction as read-only, establish its isolation level?
+A) BEGIN
+B) SET TRANSACTION*
+C) BEGIN TRANSACTION
+D) COMMIT
+Category: Databases
+
+Q: Consider money is transferred from (a) Account-A to Account-B (b) Account-B to Account-A Which of the following form a transaction?
+A) Only (a)
+B) Only (b)
+C) Both (a) and (b) individually*
+D) Either (a) or (b)
+Category: Databases
+
+Q: A view of database that appears to an application program is known as
+A) Schema
+B) Subschema*
+C) Virtual table
+D) Data model
+Category: Databases
+
+Q: Which of the following is not aggregate function in SQL?
+A) SUM
+B) MAX
+C) COUNT
+D) FIND*
+Category: Databases
+
+Q: In RDBMS, entity without key attribute of its own is
+A) Weak entity*
+B) Regular entity
+C) Illegal entity
+D) Strong entity
+Category: Databases
+
+Q: Subschema describes ____ in RDBMS.
+A) Different views of database*
+B) Database design at logical level
+C) Metadata
+D) Database design at physical level
+Category: Databases
+
+Q: Which of the following data type is used to store image in SQL table?
+A) BLOB*
+B) CHAR
+C) INT
+D) IMG
+Category: Databases
+
+Q: Which of the following SQL command is used to delete a table?
+A) ALTER
+B) REMOVE
+C) DROP*
+D) DELETE
+Category: Databases
+
+Q: Which of the following graph is useful to detect deadlock?
+A) Wait-for graph*
+B) Acyclic graph
+C) Undirected graph
+D) Spanning tree
+Category: Databases
+
+Q: In Relational data model, the degree of a relation is ____.
+A) Number of fields/attributes*
+B) Number of tuples
+C) Number of tuples and attributes
+D) Number of sets/groups
+Category: Databases
+
+Q: In DBMS, Atomicity of transaction is
+A) Transaction executes partially
+B) Transaction execution in its entirety or not at all*
+C) Transaction execution at one place but not at others
+D) Transaction depends on another transaction
+Category: Databases
+
+Q: The instance of database is
+A) Documentation of database
+B) Design of database
+C) View of database
+D) Snapshot of data*
+Category: Databases
+
+Q: SQL Datatypes relating to date and time are ____.
+A) Date with day and time
+B) Day, month and time
+C) Timestamp only
+D) Date, time and timestamp*
+Category: Databases
+
+Q: The highest level of data abstraction in database is
+A) Physical level
+B) Logical level
+C) View level*
+D) Relational level
+Category: Databases
