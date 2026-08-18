@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<meta name="theme-color" content="#1F6F63" />
+<title>Quiz Room — Build & Take Quizzes</title>
+<meta name="description" content="Paste your own questions, save them by name, and retake them any time — a clean, mobile-first quiz platform." />
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<div class="backdrop" aria-hidden="true"></div>
+
+<!-- persistent top app bar (hidden on home) -->
+<header class="appbar" id="appbar">
+  <button class="appbar__back" id="btn-back" aria-label="Go back">←</button>
+  <span class="appbar__title" id="appbar-title">Quiz Room</span>
+  <span class="appbar__spacer" aria-hidden="true"></span>
+</header>
+
+<main class="stage">
+
+  <!-- ===================== HOME ===================== -->
+  <section class="screen screen--home is-active" id="screen-home">
+    <div class="hero">
+      <span class="eyebrow">Quiz Room</span>
+      <h1>Turn any set of<br>questions into a quiz.</h1>
+      <p class="lede">Paste your own MCQs, name the set, and it's saved right on your device — ready to retake, reshare, or back up as a plain text file.</p>
+    </div>
+
+    <div class="action-grid">
+      <button class="action-card action-card--primary" id="btn-goto-create">
+        <span class="action-card__icon" aria-hidden="true">✍️</span>
+        <span class="action-card__body">
+          <strong>Create a quiz</strong>
+          <span>Paste questions, save by name</span>
+        </span>
+        <span class="action-card__arrow" aria-hidden="true">→</span>
+      </button>
+
+      <button class="action-card" id="btn-goto-library">
+        <span class="action-card__icon" aria-hidden="true">📚</span>
+        <span class="action-card__body">
+          <strong>My quizzes</strong>
+          <span id="library-count-label">Loading…</span>
+        </span>
+        <span class="action-card__arrow" aria-hidden="true">→</span>
+      </button>
+
+      <label class="action-card action-card--upload" id="btn-goto-import">
+        <span class="action-card__icon" aria-hidden="true">📥</span>
+        <span class="action-card__body">
+          <strong>Import a .txt quiz</strong>
+          <span>Restore a saved backup file</span>
+        </span>
+        <span class="action-card__arrow" aria-hidden="true">→</span>
+        <input type="file" id="import-file-input" accept=".txt" hidden />
+      </label>
+    </div>
+
+    <p class="storage-note" id="storage-note"></p>
+  </section>
+
+  <!-- ===================== CREATE ===================== -->
+  <section class="screen screen--create" id="screen-create">
+    <div class="panel">
+      <label class="field-label" for="quiz-name-input">Quiz name</label>
+      <input class="text-input" id="quiz-name-input" type="text" placeholder="e.g. Chapter 4 — Cell Biology" maxlength="60" />
+
+      <div class="field-row">
+        <label class="field-label" for="quiz-time-input">Seconds per question</label>
+        <input class="text-input text-input--num" id="quiz-time-input" type="number" min="5" max="120" value="20" />
+      </div>
+
+      <div class="format-toggle">
+        <label class="field-label" for="questions-input">Your questions</label>
+        <button class="link-btn" id="btn-show-format">Formatting guide</button>
+      </div>
+
+      <textarea id="questions-input" class="textarea" rows="10" placeholder="Paste questions here — bold/italic and Word/Docs formatting is fine.
+
+Q: What is the capital of Japan?
+A) Seoul
+B) Tokyo*
+C) Beijing
+D) Bangkok
+
+Q: 5 + 7 = ?
+A) 10
+B) 11
+C) 12
+Answer: C"></textarea>
+
+      <div class="create-actions-row">
+        <button class="btn btn--ghost" id="btn-load-sample">Load example</button>
+        <button class="btn btn--secondary" id="btn-parse">Preview questions</button>
+      </div>
+
+      <div class="parse-feedback" id="parse-feedback" aria-live="polite"></div>
+
+      <button class="btn btn--primary btn--wide" id="btn-save-quiz" disabled>Save quiz</button>
+    </div>
+
+    <!-- format guide sheet -->
+    <div class="sheet" id="format-sheet">
+      <div class="sheet__panel">
+        <div class="sheet__handle" aria-hidden="true"></div>
+        <h2>Formatting guide</h2>
+        <p>Every question just needs to start with a line beginning "Q:" — spacing around it doesn't matter.</p>
+        <pre class="format-example">Q: Your question here?
+A) First option
+B) Second option*
+C) Third option
+D) Fourth option
+Category: Optional label</pre>
+        <ul class="format-rules">
+          <li>Mark the correct option with a trailing <code>*</code>, <b>or</b> add a line like <code>Answer: B</code></li>
+          <li>2 to 6 options per question are fine</li>
+          <li><code>Category:</code> is optional</li>
+          <li>Blank lines anywhere are fine — a new question starts at the next "Q:" line, not at the blank line</li>
+          <li>Pasted from Word, Docs, or Markdown? <b>Bold</b>, <i>italic</i>, bullets, and headings are automatically cleaned up</li>
+        </ul>
+
+        <div class="ai-prompt-block">
+          <div class="ai-prompt-block__head">
+            <span class="ai-prompt-block__title">✨ Don't have questions yet?</span>
+            <span class="ai-prompt-block__sub">Give this prompt to any AI (ChatGPT, Claude, Gemini…) and paste its answer straight in above.</span>
+          </div>
+          <pre class="ai-prompt-text" id="ai-prompt-text">Generate [NUMBER] multiple-choice questions about [TOPIC].
+
+Format every question EXACTLY like this, with no numbering, no extra
+commentary, and no markdown formatting (no bold, no italics, no bullet
+symbols):
+
+Q: [question text]
+A) [option]
+B) [option]
+C) [option]
+D) [option]
+Answer: [correct letter]
+Category: [short topic label]
+
+Leave one blank line between each question.
+
+Rules:
+- Each question needs exactly 4 options (A–D), plain text only
+- Put the correct option's letter on the "Answer:" line — do not mark
+  it inline with an asterisk or bold
+- Keep each option on its own line — never combine multiple options
+  onto a single line
+- Keep questions concise (one sentence where possible) and options short
+- Category should be 1–3 words (e.g. "Geography", "Computer Basics")
+- Difficulty: [EASY / MEDIUM / HARD / MIXED]
+- Do not repeat questions or reuse the same correct-answer letter for
+  every question — vary it naturally
+
+Output only the questions in the format above — no title, no intro, no
+summary, no numbered list.</pre>
+          <button class="btn btn--secondary btn--wide" id="btn-copy-prompt">Copy prompt</button>
+        </div>
+
+        <button class="btn btn--primary btn--wide" id="btn-close-sheet">Got it</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== LIBRARY ===================== -->
+  <section class="screen screen--library" id="screen-library">
+    <div class="library-list" id="library-list"></div>
+    <div class="empty-state" id="library-empty">
+      <span class="empty-state__icon" aria-hidden="true">🗂️</span>
+      <p>No quizzes yet.</p>
+      <button class="btn btn--primary" id="btn-empty-create">Create your first quiz</button>
+    </div>
+  </section>
+
+  <!-- ===================== QUIZ ===================== -->
+  <section class="screen screen--quiz" id="screen-quiz">
+    <div class="quiz-topbar">
+      <div class="progress-track" role="progressbar" aria-label="Quiz progress" aria-valuemin="0" aria-valuemax="100">
+        <div class="progress-fill" id="progress-fill"></div>
+      </div>
+      <div class="quiz-topbar__row">
+        <span class="q-index" id="q-index">Question 1 of 10</span>
+        <span class="q-score">Score <strong id="live-score">0</strong></span>
+      </div>
+    </div>
+
+    <div class="card card--quiz">
+      <div class="quiz-head">
+        <span class="tag" id="q-category">General Knowledge</span>
+        <div class="timer" id="timer" aria-live="off">
+          <svg class="timer__ring" viewBox="0 0 64 64" aria-hidden="true">
+            <circle class="timer__track" cx="32" cy="32" r="28"></circle>
+            <circle class="timer__progress" id="timer-progress" cx="32" cy="32" r="28"></circle>
+          </svg>
+          <span class="timer__num" id="timer-num">20</span>
+        </div>
+      </div>
+
+      <h2 class="q-text" id="q-text" aria-live="polite">Loading question…</h2>
+
+      <div class="options" id="options" role="group" aria-label="Answer options"></div>
+
+      <div class="quiz-foot">
+        <button class="btn btn--ghost" id="btn-skip">Skip question</button>
+        <span class="feedback" id="feedback" aria-live="assertive"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== RESULTS ===================== -->
+  <section class="screen screen--results" id="screen-results">
+    <div class="card card--results">
+
+      <div class="confetti" id="confetti" aria-hidden="true"></div>
+
+      <div class="results-hero">
+        <span class="results-emoji" id="results-emoji">🏆</span>
+        <span class="eyebrow" id="results-tier">Outstanding</span>
+        <h1>Score: <span id="results-score">0</span></h1>
+        <p class="results-sub" id="results-sub">Here's exactly how it went, question by question.</p>
+      </div>
+
+      <div class="stat-grid">
+        <div class="stat-card">
+          <span class="stat-card__label">Accuracy</span>
+          <span class="stat-card__value" id="stat-accuracy">0%</span>
+          <span class="stat-card__note">correct ÷ attempts</span>
+          <div class="stat-bar"><div class="stat-bar__fill" id="bar-accuracy"></div></div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__label">Correct rate</span>
+          <span class="stat-card__value" id="stat-correctrate">0%</span>
+          <span class="stat-card__note">correct ÷ total questions</span>
+          <div class="stat-bar"><div class="stat-bar__fill" id="bar-correctrate"></div></div>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__label">Correct answers</span>
+          <span class="stat-card__value" id="stat-correct">0 / 0</span>
+          <span class="stat-card__note" id="stat-attempts-note">of attempted</span>
+        </div>
+        <div class="stat-card">
+          <span class="stat-card__label">Avg. time / question</span>
+          <span class="stat-card__value" id="stat-avgtime">0.0s</span>
+          <span class="stat-card__note">total <span id="stat-totaltime">0s</span></span>
+        </div>
+      </div>
+
+      <h3 class="review-title">Question review</h3>
+      <ol class="review-list" id="review-list"></ol>
+
+      <div class="results-actions">
+        <button class="btn btn--primary btn--wide" id="btn-retry">Retake this quiz</button>
+        <button class="btn btn--ghost btn--wide" id="btn-export-results">Export .txt backup</button>
+        <button class="btn btn--ghost btn--wide" id="btn-back-library">Back to my quizzes</button>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
